@@ -1,5 +1,5 @@
 # Teaching Git
 
-## First Steps
+## Basic Commands
 
-This section is supposed to contain some first steps material.
+This section introduces the fundamentals of git.
