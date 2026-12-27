@@ -2,4 +2,4 @@
 
 ## First Steps
 
-This section is supposed to contain some first steps material.
+This section gives an overview of the basic commands.
